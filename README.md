@@ -251,6 +251,14 @@ Dataverse formatted-value annotations on read.
 
 ## Develop locally
 
+```powershell
+.\install.cmd
+```
+
+The root installer delegates to `scripts\Install-ClaimsAssist.ps1`, runs
+`npm ci`, and builds the application. It does not publish or deploy to
+Dataverse. Pass `-SkipBuild` to install dependencies only.
+
 ```bash
 npm install
 npm run dev      # http://localhost:3000 (uses bundled seed data outside the Power host)
